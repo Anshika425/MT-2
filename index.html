@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration Form</title>
+    
+    <link rel="stylesheet" href="External.css">
+    
+</head>
+<body>
+
+    <div class="container">
+        <div class="header">Student Registration Form</div>
+        <p class="subtitle">Complete the form below to register for your chosen programme.</p>
+
+        <div class="form-box">
+            <h2>Student Registration</h2>
+
+            <form>
+                <table>
+                    <tr>
+                        <td>Student Name</td>
+                        <td><input type="text" class="field" placeholder="Enter your full name" required></td>
+                    </tr>
+                    <tr>
+                        <td>Email Address</td>
+                        <td><input type="email" class="field" placeholder="name@example.com" required></td>
+                    </tr>
+                    <tr>
+                        <td>Mobile Number</td>
+                        <td><input type="tel" class="field" placeholder="Enter mobile number" maxlength="10" required></td>
+                    </tr>
+                    <tr>
+                        <td>Date of Birth</td>
+                        <td><input type="date" class="field"></td>
+                    </tr>
+                    <tr>
+                        <td>Gender</td>
+                        <td>
+                            <div class="field gender">
+                                <input type="radio" name="gender"> Male
+                                <input type="radio" name="gender"> Female
+                                <input type="radio" name="gender"> other
+                            </div>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>course</td>
+                        <td>
+                            <select class="field">
+                                <option>Select a course</option>
+                                <option>B.Tech CSE</option>
+                                <option>B.Tech IT</option>
+                                <option>BCA</option>
+                                <option>MCA</option>
+                                <option>M.tech</option>
+                                <option>MBA</option>
+                            </select>
+                    
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>Address</td>
+                        <td><textarea class="field" placeholder="Enter your complete address"></textarea></td>
+                    </tr>
+                    <tr>
+                        <td>Upload Photograph</td>
+                        <td><input type="file" class="field" accept="image/*"></td>
+                    </tr>
+                    <tr>
+                        <td></td>
+                        <td>
+                            <button type="submit" class="submit">Submit</button>
+                            <button type="reset" class="reset">Reset</button>
+                        </td>
+                    </tr>
+                </table>
+            </form>
+        </div>
+    </div>
+
+</body>
+</html>
